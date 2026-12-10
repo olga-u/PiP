@@ -1,0 +1,102 @@
+============================================================
+1. Syntax errors and common exceptions
+SyntaxError: the if statement needs a colon.
+Hello
+ZeroDivisionError: division by zero
+NameError: name 'spam' is not defined
+TypeError: can only concatenate str (not "int") to str
+ValueError: invalid literal for int() with base 10: 'carrot'
+IndexError: list index out of range
+KeyError: 'purple'
+
+============================================================
+2. Which exception happens first?
+ind = 42: IndexError; division is never reached.
+ind = 2: arr[2] is 3, then 3 / 0 raises ZeroDivisionError.
+
+============================================================
+3. Float conversion challenge
+Starting variables: {'possible_float': '3.5'}
+3.5
+Starting variables: {'possible_float': 'meep'}
+That's not a valid float!
+Starting variables: {}
+No variable with that name exists!
+
+============================================================
+4. Burger validation
+Bun: brioche Patty: veggie Sauce: ketchup
+This burger has a brioche bun with a veggie patty.
+It's drizzled with a delicious ketchup sauce.
+There are fresh tomatoes.
+Also, there are exactly 5 pickles.
+You cannot have a bun made of happiness
+You cannot have a burger with these ingredients.
+You cannot have a burger with these ingredients.
+
+============================================================
+5. MissingNo challenge
+Glitch detected!
+Pokemon number is missing!
+
+============================================================
+6. DNA/RNA challenge
+Valid: DNA ACGT
+Valid: RNA ACGU
+Invalid type!
+DNA can only be made of A, C, G, and T!
+RNA can only be made of A, C, G, and U!
+
+============================================================
+7. Bank account challenge
+You are attempting an overdraft!
+Balance after failed withdrawal: 10.0
+Balance after deposit and withdrawal: 25.0
+
+============================================================
+8. try / except / else / finally
+Input: 4
+Success: 0.5
+Attempt finished.
+Input: carrot
+Invalid integer.
+Attempt finished.
+Input: 0
+Cannot divide by zero.
+Attempt finished.
+
+============================================================
+9. Inheritance and exception arguments
+B
+C
+D
+<class 'Exception'>
+('spam', 'eggs')
+('spam', 'eggs')
+x = spam
+y = eggs
+
+============================================================
+10. Function errors, re-raising and chaining
+Handling run-time error: division by zero
+An exception flew by!
+Outer handler: HiThere
+Failed to open database
+Original cause: Connection refused
+Invalid supplied value
+Hide earlier traceback context: True
+
+============================================================
+11. Custom exceptions with additional attributes
+This is a custom error message
+Invalid operation (Error Code: 400)
+Valid division: 5.0
+Caught an error: Division by zero is not allowed
+Caught an error: Syntax error in example.txt at line 13
+Filename attribute: example.txt
+
+============================================================
+12. Files, cleanup and expected errors
+valid.txt contains 42
+invalid.txt does not start with an integer.
+missing.txt does not exist.
