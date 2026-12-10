@@ -59,7 +59,7 @@ def basic_errors():
     except IndexError as error:
         print("IndexError:", error)
     try:
-        print({"blue": "calm"}["purple"])
+        print({"blue": "calm"}["green"])
     except KeyError as error:
         print("KeyError:", error)
 
