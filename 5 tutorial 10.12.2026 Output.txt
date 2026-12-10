@@ -7,7 +7,7 @@ NameError: name 'spam' is not defined
 TypeError: can only concatenate str (not "int") to str
 ValueError: invalid literal for int() with base 10: 'carrot'
 IndexError: list index out of range
-KeyError: 'purple'
+KeyError: 'green'
 
 ============================================================
 2. Which exception happens first?
