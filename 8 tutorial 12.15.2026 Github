@@ -1,0 +1,8 @@
+Working on github
+1. Register
+2. configure github on Visual code
+3. commit, push, pull
+4. view history 
+
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
